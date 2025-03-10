@@ -1573,7 +1573,7 @@ This commit introduces a new AIDropdownItems component that provides a set of in
 
 - Enhance EvidenceLibrary component with suppressHydrationWarning for improved SSR compatibility
 
-- Added suppressHydrationWarning to <h2> and <span> elements to prevent hydration errors in server-side rendering.
+- Added suppressHydrationWarning to h2and span elements to prevent hydration errors in server-side rendering.
 - Ensured consistent rendering behavior across different locales and improved overall component stability. _(2024-12-12)_
 
 - Update EvidenceLibrary component styles for better RTL support _(2024-12-12)_
@@ -2323,14 +2323,6 @@ This update introduces caching mechanisms for user collections and likes within 
 
 
 ### 🤖 AI Features
-
-- Update main1.yml _(2025-03-08)_
-
-- Create main1.yml _(2025-03-08)_
-
-- Update main.yml _(2025-03-08)_
-
-- Create main.yml _(2025-03-08)_
 
 - Remove debug console log in AI chat route _(2025-03-08)_
 
